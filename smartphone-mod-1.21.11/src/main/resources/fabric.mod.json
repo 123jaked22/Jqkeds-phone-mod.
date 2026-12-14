@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "smartphone",
+  "version": "${version}",
+  "name": "Smartphone",
+  "description": "A client-side phone opened with a keybind. Other players with the mod see it.",
+  "authors": [
+    "you"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.smartphone.PhoneMod"
+    ],
+    "client": [
+      "com.example.smartphone.client.PhoneClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    {
+      "config": "smartphone.mixins.json",
+      "environment": "client"
+    }
+  ]
+}
